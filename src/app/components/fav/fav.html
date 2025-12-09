@@ -1,0 +1,12 @@
+@if (myFavMusics(); as favMusics) {
+
+    @for(music of favMusics; track  music.id){
+        <app-card [musicData]="music"></app-card>
+    }
+    @empty {
+            <h4>no musics</h4>
+    }
+}
+@else {
+    <h4>Loading....</h4>
+}

@@ -1,0 +1,12 @@
+<div (click)="goToDetails(musicData.id)" [class.fav]="isInAll">
+    <img [src]="musicData.thumbnail" alt="">
+    <h2>{{musicData.title}}</h2>
+    <p>{{musicData.station}}</p>
+
+    @if (isInAll) {
+    <button (click)="addToFav(musicData)">Add to fav</button>
+    }
+    @else {
+    <button (click)="deleteMusic(musicData.id)">delete</button>
+    }
+</div>
